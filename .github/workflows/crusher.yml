@@ -8,11 +8,13 @@ on:
       - main
 jobs:
   update-crusher:
+    permissions:
+      contents: write # git-auto-commit-action commits the updated manifest
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
-          persist-credentials: false
+          persist-credentials: true # git-auto-commit-action pushes with these credentials
       - name: Build
         shell: pwsh
         run: |
