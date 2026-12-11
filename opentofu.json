@@ -1,9 +1,9 @@
 {
-  "version": "v1.12.1",
+  "version": "v1.13.11",
   "description": "Open tofu is an open source replacement for Terraform",
   "license": "Apache-2.0",
-  "url": "https://github.com/opentofu/opentofu/releases/download/v1.12.1/tofu_1.12.1_windows_amd64.zip",
+  "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip",
   "homepage": "https://github.com/opentofu/opentofu",
-  "hash": "A6D8FD924753AB6D3D4F0143D29214A31679A5FCA8BFB59F5EDDE263B3A1C3FC",
+  "hash": "69C12BBD6B32A1F65BF7450A81085BEAE105BA40A06FC9D71F3009EAC91182F0",
   "bin": "tofu.exe"
 }
