@@ -1,9 +1,9 @@
 {
-  "version": "v0.1.62",
+  "version": "v0.1.63",
   "description": "Ghat helps you update you GHA dependencies",
   "license": "Apache-2.0",
-  "url": "https://github.com/jameswoolfenden/ghat/releases/download/v0.1.62/ghat_0.1.62_windows_amd64.zip#/ghat.zip",
+  "url": "https://github.com/jameswoolfenden/ghat/releases/download/v0.1.63/ghat_0.1.63_windows_amd64.zip#/ghat.zip",
   "homepage": "https://github.com/JamesWoolfenden/ghat",
-  "hash": "770BFDA4446D12CEB675B507394AEF9342CD67B9933FDBD5025F431B9A6505FC",
+  "hash": "374BCEDCC5356072E3F9BC8A62CD63921BCD2F4C077093147A562BADB41B41DC",
   "bin": "ghat.exe"
 }
